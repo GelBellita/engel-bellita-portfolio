@@ -108,9 +108,18 @@
           </li>
 
           <li class="project reveal" style="--i:1">
-            <div class="preview preview-browser" aria-hidden="true">
-              <div class="browser-bar"><span></span><span></span><span></span><em>ipt-2026</em></div>
-              <img src="images/projects/ipt-2026.jpg" alt="" loading="lazy" width="1280" height="800">
+            <div class="preview preview-code" aria-hidden="true">
+              <div class="code-window">
+                <div class="browser-bar"><span></span><span></span><span></span><em>app-routing.module.ts</em></div>
+                <pre><code><b class="k">const</b> routes: Routes = [
+  { path: <i>''</i>, component: <b class="f">HomeComponent</b>,
+    canActivate: [<b class="f">AuthGuard</b>] },
+  { path: <i>'account'</i>, loadChildren: accountModule },
+  { path: <i>'profile'</i>, loadChildren: profileModule },
+  { path: <i>'admin'</i>, loadChildren: adminModule,
+    data: { roles: [Role.<b class="f">Admin</b>] } }
+];</code></pre>
+              </div>
             </div>
             <div class="project-body">
               <div class="project-top">
