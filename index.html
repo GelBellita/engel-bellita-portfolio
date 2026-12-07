@@ -6,342 +6,402 @@
   <title>Engel Bellita | Full-Stack Developer</title>
   <meta name="description" content="Portfolio of Engel Bellita, a BSIT student at the University of Cebu building web and mobile applications.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,600..800,100&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <!-- Reusable decorative flowers (hidden from screen readers) -->
+  <svg class="defs" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="daisy" viewBox="-50 -50 100 100">
+        <g fill="#fffdf6" stroke="#e7dcc4" stroke-width="1.5">
+          <ellipse rx="11" ry="23" cy="-24"/>
+          <ellipse rx="11" ry="23" cy="-24" transform="rotate(45)"/>
+          <ellipse rx="11" ry="23" cy="-24" transform="rotate(90)"/>
+          <ellipse rx="11" ry="23" cy="-24" transform="rotate(135)"/>
+          <ellipse rx="11" ry="23" cy="-24" transform="rotate(180)"/>
+          <ellipse rx="11" ry="23" cy="-24" transform="rotate(225)"/>
+          <ellipse rx="11" ry="23" cy="-24" transform="rotate(270)"/>
+          <ellipse rx="11" ry="23" cy="-24" transform="rotate(315)"/>
+        </g>
+        <circle r="13" fill="#e9b949"/>
+      </symbol>
+      <symbol id="bloom" viewBox="-50 -50 100 100">
+        <g fill="#e48a91">
+          <circle r="17" cy="-25"/>
+          <circle r="17" cy="-25" transform="rotate(72)"/>
+          <circle r="17" cy="-25" transform="rotate(144)"/>
+          <circle r="17" cy="-25" transform="rotate(216)"/>
+          <circle r="17" cy="-25" transform="rotate(288)"/>
+        </g>
+        <circle r="13" fill="#f3d27a"/>
+        <circle r="5" fill="#c9952b"/>
+      </symbol>
+      <symbol id="tulip" viewBox="0 0 60 110">
+        <path d="M30 108 V48" stroke="#5f7d45" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <path d="M30 92 C16 86 9 74 11 62 C23 66 30 76 30 92 Z" fill="#839958"/>
+        <path d="M30 80 C42 74 49 64 48 54 C37 57 31 66 30 80 Z" fill="#9aae6e"/>
+        <path d="M13 14 C12 38 20 50 30 50 C40 50 48 38 47 14 L39 25 L30 8 L21 25 Z" fill="#a8323f"/>
+      </symbol>
+      <symbol id="sprig" viewBox="0 0 60 120">
+        <path d="M30 118 C30 80 32 40 34 4" stroke="#5f7d45" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <g fill="#839958">
+          <path d="M31 96 C18 92 10 82 10 72 C22 74 30 84 31 96 Z"/>
+          <path d="M31 76 C44 72 52 62 52 52 C40 54 32 64 31 76 Z"/>
+          <path d="M32 56 C20 52 13 43 13 34 C24 36 31 45 32 56 Z"/>
+          <path d="M33 36 C45 32 51 23 51 14 C40 16 34 25 33 36 Z"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">EB</span>Engel Bellita</a>
+      <a class="brand" href="#top">
+        <svg class="brand-flower" aria-hidden="true"><use href="#bloom"/></svg>
+        Engel Bellita
+      </a>
       <nav aria-label="Main">
         <ul class="nav-list">
           <li><a href="#projects">Projects</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a class="nav-cta" href="#contact">Say hi</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="intro" id="top" aria-labelledby="intro-title">
-      <div class="container intro-inner">
-        <p class="eyebrow load-in" style="--d:0">BSIT Student &middot; Full-Stack Developer</p>
-        <h1 id="intro-title" class="load-in" style="--d:1">I build web and mobile applications, from the database to the interface.</h1>
-        <p class="lead load-in" style="--d:2">
-          I'm a 4th-year Information Technology student at the University of Cebu &ndash; Main Campus in Cebu City, Philippines.
-          I work with TypeScript, Angular, Node.js, C#/ASP.NET, Flutter and SQL, and I'm open to IT internship opportunities in Cebu.
-        </p>
-        <div class="actions load-in" style="--d:3">
-          <a class="button button-primary" href="#projects">View projects</a>
-          <a class="button button-secondary" href="https://github.com/GelBellita" target="_blank" rel="noopener noreferrer">
-            GitHub profile<span class="sr-only"> (opens in a new tab)</span>
-          </a>
+    <!-- Intro -->
+    <section class="intro scallop scallop-sage" id="top" aria-labelledby="intro-title">
+      <div class="container intro-grid">
+        <div class="intro-text">
+          <p class="pill-label load-in" style="--d:0">BSIT Student &middot; Full-Stack Developer</p>
+          <h1 id="intro-title" class="load-in" style="--d:1">Hi, I'm Engel.<br><em>I build apps people enjoy using.</em></h1>
+          <p class="lead load-in" style="--d:2">
+            I'm a 4th-year Information Technology student at the University of Cebu &ndash; Main Campus.
+            I make web and mobile apps with TypeScript, Angular, Node.js, C#/ASP.NET, Flutter and SQL,
+            and I'm open to IT internships in Cebu.
+          </p>
+          <div class="actions load-in" style="--d:3">
+            <a class="button button-maroon" href="#projects">See my projects</a>
+            <a class="button button-butter" href="#contact">Send me a message</a>
+          </div>
+          <ul class="stats load-in" style="--d:4" aria-label="Quick facts">
+            <li><strong>12</strong> projects</li>
+            <li><strong>7</strong> languages</li>
+            <li><strong>Cebu</strong>, PH</li>
+          </ul>
         </div>
-        <dl class="stats load-in" style="--d:4">
-          <div><dt>Projects</dt><dd>12</dd></div>
-          <div><dt>Languages</dt><dd>7</dd></div>
-          <div><dt>Based in</dt><dd>Cebu, PH</dd></div>
-        </dl>
+
+        <div class="intro-art load-in" style="--d:2" aria-hidden="true">
+          <div class="arch">
+            <img class="cartoon cartoon-cat" src="images/cartoons/cat-laptop.png" alt="" width="520" height="453">
+            <span class="speech">npm run dream</span>
+          </div>
+          <svg class="deco deco-1 float"><use href="#daisy"/></svg>
+          <svg class="deco deco-2 float-slow"><use href="#bloom"/></svg>
+          <svg class="deco deco-3 sway"><use href="#tulip"/></svg>
+          <svg class="deco deco-4 sway-slow"><use href="#sprig"/></svg>
+          <svg class="deco deco-5 float"><use href="#daisy"/></svg>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="projects" aria-labelledby="projects-title">
+    <!-- Projects -->
+    <section class="section section-sage" id="projects" aria-labelledby="projects-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="section-kicker">Work</p>
-          <h2 id="projects-title">Selected projects</h2>
-          <p class="section-note">Select a card to open the project. <span class="legend"><span class="dot dot-live" aria-hidden="true"></span>Live</span> opens the running site; <span class="legend"><span class="dot" aria-hidden="true"></span>Source</span> opens the code on GitHub.</p>
+          <img class="peek peek-right" src="images/cartoons/ghost-wave.png" alt="" aria-hidden="true" width="420" height="403">
+          <p class="pill-label">My work</p>
+          <h2 id="projects-title">Made with care,<br>shipped with code</h2>
+          <p class="section-note">Click a card to open the live project. Every project runs online, so you can try it yourself.</p>
         </div>
 
         <ul class="project-grid project-grid-featured">
-          <li class="project reveal" style="--i:0">
+          <li class="project tint-blush reveal" style="--i:0">
             <div class="preview preview-phone" aria-hidden="true">
               <div class="phone"><img src="images/projects/alisto.jpg" alt="" loading="lazy" width="390" height="844"></div>
+              <svg class="card-flower float"><use href="#bloom"/></svg>
             </div>
             <div class="project-body">
-              <div class="project-top">
-                <h3><a class="project-link" href="https://github.com/GelBellita/Alisto_App" target="_blank" rel="noopener noreferrer">Alisto<span class="sr-only"> (source code, opens in a new tab)</span></a></h3>
-                <span class="status">Source</span>
-              </div>
               <p class="project-kind">Mobile app</p>
+              <h3><a class="project-link" href="LINK_ALISTO" target="_blank" rel="noopener noreferrer">Alisto<span class="sr-only"> (live site, opens in a new tab)</span></a></h3>
               <p>Emergency alert app for families caring for elderly relatives. Pairs with a Raspberry Pi device to deliver real-time alerts with a loud alarm, device location and alert history.</p>
               <ul class="tags" aria-label="Technologies"><li>Flutter</li><li>Dart</li><li>Firebase</li><li>Kotlin</li></ul>
-              <span class="project-action" aria-hidden="true">View source <span class="arrow">&#8599;</span></span>
+              <div class="project-footer">
+                <span class="project-action" aria-hidden="true">Open live app <span class="arrow">&#8599;</span></span>
+                <a class="secondary-link" href="https://github.com/GelBellita/Alisto_App" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for Alisto on GitHub, opens in a new tab</span></a>
+              </div>
             </div>
           </li>
 
-          <li class="project reveal" style="--i:1">
+          <li class="project tint-sage reveal" style="--i:1">
             <div class="preview preview-browser" aria-hidden="true">
-              <div class="browser-bar"><span></span><span></span><span></span><em>plantopia</em></div>
-              <img src="images/projects/plantopia.jpg" alt="" loading="lazy" width="1280" height="800">
+              <div class="browser"><div class="browser-bar"><span></span><span></span><span></span></div><img src="images/projects/plantopia.jpg" alt="" loading="lazy" width="960" height="600"></div>
             </div>
             <div class="project-body">
-              <div class="project-top">
-                <h3><a class="project-link" href="https://github.com/GelBellita/PLANTOPIA" target="_blank" rel="noopener noreferrer">Plantopia<span class="sr-only"> (source code, opens in a new tab)</span></a></h3>
-                <span class="status">Source</span>
-              </div>
               <p class="project-kind">E-commerce web app</p>
+              <h3><a class="project-link" href="LINK_PLANTOPIA" target="_blank" rel="noopener noreferrer">Plantopia<span class="sr-only"> (live site, opens in a new tab)</span></a></h3>
               <p>Online plant shop with a categorized catalog, search, wishlist, cart, checkout, order tracking, notifications and user accounts with hashed passwords.</p>
-              <ul class="tags" aria-label="Technologies"><li>ASP.NET Core MVC</li><li>C#</li><li>SQL Server</li><li>EF Core</li></ul>
-              <span class="project-action" aria-hidden="true">View source <span class="arrow">&#8599;</span></span>
+              <ul class="tags" aria-label="Technologies"><li>ASP.NET Core MVC</li><li>C#</li><li>SQL</li><li>EF Core</li></ul>
+              <div class="project-footer">
+                <span class="project-action" aria-hidden="true">Open live site <span class="arrow">&#8599;</span></span>
+                <a class="secondary-link" href="https://github.com/GelBellita/PLANTOPIA" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for Plantopia on GitHub, opens in a new tab</span></a>
+              </div>
             </div>
           </li>
 
-          <li class="project reveal" style="--i:0">
+          <li class="project tint-butter reveal" style="--i:0">
             <div class="preview preview-browser" aria-hidden="true">
-              <div class="browser-bar"><span></span><span></span><span></span><em>sit-in-monitoring</em></div>
-              <img src="images/projects/sit-in.jpg" alt="" loading="lazy" width="1280" height="800">
+              <div class="browser"><div class="browser-bar"><span></span><span></span><span></span></div><img src="images/projects/sit-in.jpg" alt="" loading="lazy" width="960" height="600"></div>
             </div>
             <div class="project-body">
-              <div class="project-top">
-                <h3><a class="project-link" href="https://github.com/GelBellita/Sit-In-Monitoring-System" target="_blank" rel="noopener noreferrer">Sit-In Monitoring System<span class="sr-only"> (source code, opens in a new tab)</span></a></h3>
-                <span class="status">Source</span>
-              </div>
               <p class="project-kind">Web system</p>
+              <h3><a class="project-link" href="LINK_SITIN" target="_blank" rel="noopener noreferrer">Sit-In Monitoring System<span class="sr-only"> (live site, opens in a new tab)</span></a></h3>
               <p>Platform for managing student access to the College of Computer Studies labs, with reservations, session history, feedback, notifications, a leaderboard and an admin side.</p>
               <ul class="tags" aria-label="Technologies"><li>Python</li><li>Flask</li><li>SQLite</li></ul>
-              <span class="project-action" aria-hidden="true">View source <span class="arrow">&#8599;</span></span>
-            </div>
-          </li>
-
-          <li class="project reveal" style="--i:1">
-            <div class="preview preview-code" aria-hidden="true">
-              <div class="code-window">
-                <div class="browser-bar"><span></span><span></span><span></span><em>app-routing.module.ts</em></div>
-                <pre><code><b class="k">const</b> routes: Routes = [
-  { path: <i>''</i>, component: <b class="f">HomeComponent</b>,
-    canActivate: [<b class="f">AuthGuard</b>] },
-  { path: <i>'account'</i>, loadChildren: accountModule },
-  { path: <i>'profile'</i>, loadChildren: profileModule },
-  { path: <i>'admin'</i>, loadChildren: adminModule,
-    data: { roles: [Role.<b class="f">Admin</b>] } }
-];</code></pre>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-top">
-                <h3><a class="project-link" href="https://github.com/GelBellita/ipt-2026" target="_blank" rel="noopener noreferrer">IPT 2026<span class="sr-only"> (source code, opens in a new tab)</span></a></h3>
-                <span class="status">Source</span>
-              </div>
-              <p class="project-kind">Full-stack web app</p>
-              <p>Angular frontend and a TypeScript/Express API with JWT authentication, email verification, account management and admin pages.</p>
-              <ul class="tags" aria-label="Technologies"><li>Angular</li><li>Node.js</li><li>TypeScript</li><li>MySQL</li></ul>
-              <span class="project-action" aria-hidden="true">View source <span class="arrow">&#8599;</span></span>
-            </div>
-          </li>
-
-          <li class="project reveal" style="--i:0">
-            <div class="preview preview-code" aria-hidden="true">
-              <div class="code-window">
-                <div class="browser-bar"><span></span><span></span><span></span><em>node-mysql-api</em></div>
-                <pre><code><b class="m-post">POST</b>   /accounts/register
-<b class="m-post">POST</b>   /accounts/verify-email
-<b class="m-post">POST</b>   /accounts/authenticate
-<b class="m-post">POST</b>   /accounts/refresh-token
-<b class="m-post">POST</b>   /accounts/forgot-password
-<b class="m-get">GET</b>    /accounts/:id
-<b class="m-put">PUT</b>    /accounts/:id
-<b class="m-del">DELETE</b> /accounts/:id</code></pre>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-top">
-                <h3><a class="project-link" href="https://github.com/GelBellita/Node-MySQL-API" target="_blank" rel="noopener noreferrer">Node MySQL API<span class="sr-only"> (source code, opens in a new tab)</span></a></h3>
-                <span class="status">Source</span>
-              </div>
-              <p class="project-kind">REST API</p>
-              <p>REST API with registration, email verification, JWT refresh tokens, password reset and role-based access control for admins and users.</p>
-              <ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>Express</li><li>MySQL</li><li>JWT</li></ul>
-              <span class="project-action" aria-hidden="true">View source <span class="arrow">&#8599;</span></span>
-            </div>
-          </li>
-
-          <li class="project reveal" style="--i:1">
-            <div class="preview preview-browser" aria-hidden="true">
-              <div class="browser-bar"><span></span><span></span><span></span><em>typescript-crud-api</em></div>
-              <img src="images/projects/ts-crud.jpg" alt="" loading="lazy" width="1280" height="800">
-            </div>
-            <div class="project-body">
-              <div class="project-top">
-                <h3><a class="project-link" href="https://github.com/GelBellita/TYPESCRIPT-CRUD-API" target="_blank" rel="noopener noreferrer">TypeScript CRUD API<span class="sr-only"> (source code, opens in a new tab)</span></a></h3>
-                <span class="status">Source</span>
-              </div>
-              <p class="project-kind">REST API with frontend</p>
-              <p>User management with full create, read, update and delete operations, request validation and password hashing, plus a simple frontend.</p>
-              <ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>Express</li><li>Sequelize</li><li>MySQL</li></ul>
-              <span class="project-action" aria-hidden="true">View source <span class="arrow">&#8599;</span></span>
-            </div>
-          </li>
-        </ul>
-
-        <div class="section-head section-head-sub reveal">
-          <p class="section-kicker">Practice</p>
-          <h2 id="coursework-title">Coursework and practice</h2>
-        </div>
-        <ul class="project-grid project-grid-compact" aria-labelledby="coursework-title">
-          <li class="project reveal" style="--i:0">
-            <div class="preview preview-browser" aria-hidden="true">
-              <div class="browser-bar"><span></span><span></span><span></span><em>first-website</em></div>
-              <img src="images/projects/first-website.jpg" alt="" loading="lazy" width="1280" height="800">
-            </div>
-            <div class="project-body">
-              <div class="project-top">
-                <h3><a class="project-link" href="https://gelbellita.github.io/WEBDEV_ACTIVITIES/1ST%20WEBSITE%20CREATED/Home.html" target="_blank" rel="noopener noreferrer">First Website<span class="sr-only"> (live site, opens in a new tab)</span></a></h3>
-                <span class="status status-live">Live</span>
-              </div>
-              <p>The first website I built: a multi-page static site with home, about and FAQ pages.</p>
-              <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li></ul>
               <div class="project-footer">
-                <span class="project-action" aria-hidden="true">Visit site <span class="arrow">&#8599;</span></span>
-                <a class="secondary-link" href="https://github.com/GelBellita/WEBDEV_ACTIVITIES" target="_blank" rel="noopener noreferrer">Source<span class="sr-only"> code for First Website, opens in a new tab</span></a>
+                <span class="project-action" aria-hidden="true">Open live site <span class="arrow">&#8599;</span></span>
+                <a class="secondary-link" href="https://github.com/GelBellita/Sit-In-Monitoring-System" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for Sit-In Monitoring System on GitHub, opens in a new tab</span></a>
               </div>
             </div>
           </li>
 
-          <li class="project reveal" style="--i:1">
+          <li class="project tint-rose reveal" style="--i:1">
             <div class="preview preview-browser" aria-hidden="true">
-              <div class="browser-bar"><span></span><span></span><span></span><em>role-based-app</em></div>
-              <img src="images/projects/role-based.jpg" alt="" loading="lazy" width="1280" height="800">
+              <div class="browser"><div class="browser-bar"><span></span><span></span><span></span></div><img src="images/projects/ipt-2026.jpg" alt="" loading="lazy" width="960" height="600"></div>
             </div>
             <div class="project-body">
-              <div class="project-top">
-                <h3><a class="project-link" href="https://github.com/GelBellita/role-based-app-backend" target="_blank" rel="noopener noreferrer">Role-Based App Backend<span class="sr-only"> (source code, opens in a new tab)</span></a></h3>
-                <span class="status">Source</span>
+              <p class="project-kind">Full-stack web app</p>
+              <h3><a class="project-link" href="LINK_IPT" target="_blank" rel="noopener noreferrer">IPT 2026<span class="sr-only"> (live site, opens in a new tab)</span></a></h3>
+              <p>Angular frontend and a TypeScript/Express API with JWT authentication, email verification, account management and admin pages.</p>
+              <ul class="tags" aria-label="Technologies"><li>Angular</li><li>Node.js</li><li>TypeScript</li><li>SQL</li></ul>
+              <div class="project-footer">
+                <span class="project-action" aria-hidden="true">Open live site <span class="arrow">&#8599;</span></span>
+                <a class="secondary-link" href="https://github.com/GelBellita/ipt-2026" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for IPT 2026 on GitHub, opens in a new tab</span></a>
               </div>
-              <p>Express API with registration, JWT login, bcrypt password hashing, protected routes and an admin-only dashboard.</p>
-              <ul class="tags" aria-label="Technologies"><li>Node.js</li><li>Express</li><li>JWT</li></ul>
-              <span class="project-action" aria-hidden="true">View source <span class="arrow">&#8599;</span></span>
             </div>
           </li>
 
-          <li class="project reveal" style="--i:2">
+          <li class="project tint-sage reveal" style="--i:0">
             <div class="preview preview-browser" aria-hidden="true">
-              <div class="browser-bar"><span></span><span></span><span></span><em>fullstack-prototype</em></div>
-              <img src="images/projects/fullstack-prototype.jpg" alt="" loading="lazy" width="1280" height="800">
+              <div class="browser"><div class="browser-bar"><span></span><span></span><span></span></div><img src="images/projects/node-mysql-api.jpg" alt="" loading="lazy" width="960" height="600"></div>
             </div>
             <div class="project-body">
-              <div class="project-top">
-                <h3><a class="project-link" href="https://github.com/GelBellita/fullstack-prototype-bellita" target="_blank" rel="noopener noreferrer">Full-Stack Prototype<span class="sr-only"> (source code, opens in a new tab)</span></a></h3>
-                <span class="status">Source</span>
+              <p class="project-kind">REST API</p>
+              <h3><a class="project-link" href="LINK_NODEAPI" target="_blank" rel="noopener noreferrer">Node MySQL API<span class="sr-only"> (live API docs, opens in a new tab)</span></a></h3>
+              <p>REST API with registration, email verification, JWT refresh tokens, password reset and role-based access control. Try every endpoint in the live API docs.</p>
+              <ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>Express</li><li>SQL</li><li>JWT</li></ul>
+              <div class="project-footer">
+                <span class="project-action" aria-hidden="true">Open live API docs <span class="arrow">&#8599;</span></span>
+                <a class="secondary-link" href="https://github.com/GelBellita/Node-MySQL-API" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for Node MySQL API on GitHub, opens in a new tab</span></a>
               </div>
-              <p>A role-based single-page application built from scratch using only frontend technologies.</p>
-              <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
-              <span class="project-action" aria-hidden="true">View source <span class="arrow">&#8599;</span></span>
             </div>
           </li>
 
-          <li class="project reveal" style="--i:0">
+          <li class="project tint-blush reveal" style="--i:1">
             <div class="preview preview-browser" aria-hidden="true">
-              <div class="browser-bar"><span></span><span></span><span></span><em>my-express-app</em></div>
-              <img src="images/projects/express-app.jpg" alt="" loading="lazy" width="1280" height="800">
+              <div class="browser"><div class="browser-bar"><span></span><span></span><span></span></div><img src="images/projects/ts-crud.jpg" alt="" loading="lazy" width="960" height="600"></div>
             </div>
             <div class="project-body">
-              <div class="project-top">
-                <h3><a class="project-link" href="https://github.com/GelBellita/my-express-app" target="_blank" rel="noopener noreferrer">Express Web App<span class="sr-only"> (source code, opens in a new tab)</span></a></h3>
-                <span class="status">Source</span>
+              <p class="project-kind">REST API with frontend</p>
+              <h3><a class="project-link" href="LINK_TSCRUD" target="_blank" rel="noopener noreferrer">TypeScript CRUD API<span class="sr-only"> (live site, opens in a new tab)</span></a></h3>
+              <p>User management with full create, read, update and delete operations, request validation and password hashing, plus a simple frontend.</p>
+              <ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>Express</li><li>Sequelize</li><li>SQL</li></ul>
+              <div class="project-footer">
+                <span class="project-action" aria-hidden="true">Open live site <span class="arrow">&#8599;</span></span>
+                <a class="secondary-link" href="https://github.com/GelBellita/TYPESCRIPT-CRUD-API" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for TypeScript CRUD API on GitHub, opens in a new tab</span></a>
               </div>
-              <p>A basic Express application demonstrating routing, GET and POST requests, middleware and static files.</p>
-              <ul class="tags" aria-label="Technologies"><li>Node.js</li><li>Express</li></ul>
-              <span class="project-action" aria-hidden="true">View source <span class="arrow">&#8599;</span></span>
-            </div>
-          </li>
-
-          <li class="project reveal" style="--i:1">
-            <div class="preview preview-code" aria-hidden="true">
-              <div class="code-window">
-                <div class="browser-bar"><span></span><span></span><span></span><em>review.js</em></div>
-                <pre><code><b class="k">const</b> topics = [
-  <i>'variables'</i>, <i>'functions'</i>,
-  <i>'arrays'</i>, <i>'objects'</i>,
-  <i>'promises'</i>, <i>'async/await'</i>
-];
-
-topics.<b class="f">forEach</b>(t =&gt; <b class="f">review</b>(t));</code></pre>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-top">
-                <h3><a class="project-link" href="https://github.com/GelBellita/JS-REVIEW-PROJECT-BELLITA" target="_blank" rel="noopener noreferrer">JavaScript Review<span class="sr-only"> (source code, opens in a new tab)</span></a></h3>
-                <span class="status">Source</span>
-              </div>
-              <p>A review of JavaScript concepts, from the basics to advanced topics.</p>
-              <ul class="tags" aria-label="Technologies"><li>JavaScript</li></ul>
-              <span class="project-action" aria-hidden="true">View source <span class="arrow">&#8599;</span></span>
-            </div>
-          </li>
-
-          <li class="project reveal" style="--i:2">
-            <div class="preview preview-code" aria-hidden="true">
-              <div class="code-window">
-                <div class="browser-bar"><span></span><span></span><span></span><em>Main.java</em></div>
-                <pre><code><b class="k">public class</b> <b class="f">Student</b> {
-  <b class="k">private</b> String name;
-
-  <b class="k">public</b> <b class="f">Student</b>(String name) {
-    <b class="k">this</b>.name = name;
-  }
-}</code></pre>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-top">
-                <h3><a class="project-link" href="https://github.com/GelBellita/ooprog21_2024" target="_blank" rel="noopener noreferrer">Object-Oriented Programming<span class="sr-only"> (source code, opens in a new tab)</span></a></h3>
-                <span class="status">Source</span>
-              </div>
-              <p>Java exercises from an object-oriented programming course, organized by chapter.</p>
-              <ul class="tags" aria-label="Technologies"><li>Java</li></ul>
-              <span class="project-action" aria-hidden="true">View source <span class="arrow">&#8599;</span></span>
             </div>
           </li>
         </ul>
+
+        <div class="picks reveal">
+          <div class="section-head section-head-sub">
+            <p class="pill-label pill-label-light">Practice</p>
+            <h2 id="coursework-title">Coursework &amp; practice</h2>
+          </div>
+          <ul class="project-grid project-grid-compact" aria-labelledby="coursework-title">
+            <li class="project tint-butter reveal" style="--i:0">
+              <div class="preview preview-browser" aria-hidden="true">
+                <div class="browser"><div class="browser-bar"><span></span><span></span><span></span></div><img src="images/projects/first-website.jpg" alt="" loading="lazy" width="960" height="600"></div>
+              </div>
+              <div class="project-body">
+                <h3><a class="project-link" href="LINK_FIRSTSITE" target="_blank" rel="noopener noreferrer">First Website<span class="sr-only"> (live site, opens in a new tab)</span></a></h3>
+                <p>The first website I built: a multi-page static site with home, about and FAQ pages.</p>
+                <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li></ul>
+                <div class="project-footer">
+                  <span class="project-action" aria-hidden="true">Open site <span class="arrow">&#8599;</span></span>
+                  <a class="secondary-link" href="https://github.com/GelBellita/WEBDEV_ACTIVITIES" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for First Website on GitHub, opens in a new tab</span></a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project tint-rose reveal" style="--i:1">
+              <div class="preview preview-browser" aria-hidden="true">
+                <div class="browser"><div class="browser-bar"><span></span><span></span><span></span></div><img src="images/projects/role-based.jpg" alt="" loading="lazy" width="960" height="600"></div>
+              </div>
+              <div class="project-body">
+                <h3><a class="project-link" href="LINK_ROLEBASED" target="_blank" rel="noopener noreferrer">Role-Based App<span class="sr-only"> (live site, opens in a new tab)</span></a></h3>
+                <p>Express API with registration, JWT login, bcrypt password hashing, protected routes and an admin-only dashboard.</p>
+                <ul class="tags" aria-label="Technologies"><li>Node.js</li><li>Express</li><li>JWT</li></ul>
+                <div class="project-footer">
+                  <span class="project-action" aria-hidden="true">Open site <span class="arrow">&#8599;</span></span>
+                  <a class="secondary-link" href="https://github.com/GelBellita/role-based-app-backend" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for Role-Based App on GitHub, opens in a new tab</span></a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project tint-sage reveal" style="--i:2">
+              <div class="preview preview-browser" aria-hidden="true">
+                <div class="browser"><div class="browser-bar"><span></span><span></span><span></span></div><img src="images/projects/fullstack-prototype.jpg" alt="" loading="lazy" width="960" height="600"></div>
+              </div>
+              <div class="project-body">
+                <h3><a class="project-link" href="LINK_PROTOTYPE" target="_blank" rel="noopener noreferrer">Full-Stack Prototype<span class="sr-only"> (live site, opens in a new tab)</span></a></h3>
+                <p>A role-based single-page application built from scratch using only frontend technologies.</p>
+                <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+                <div class="project-footer">
+                  <span class="project-action" aria-hidden="true">Open site <span class="arrow">&#8599;</span></span>
+                  <a class="secondary-link" href="https://github.com/GelBellita/fullstack-prototype-bellita" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for Full-Stack Prototype on GitHub, opens in a new tab</span></a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project tint-blush reveal" style="--i:0">
+              <div class="preview preview-browser" aria-hidden="true">
+                <div class="browser"><div class="browser-bar"><span></span><span></span><span></span></div><img src="images/projects/express-app.jpg" alt="" loading="lazy" width="960" height="600"></div>
+              </div>
+              <div class="project-body">
+                <h3><a class="project-link" href="LINK_EXPRESS" target="_blank" rel="noopener noreferrer">Express Web App<span class="sr-only"> (live site, opens in a new tab)</span></a></h3>
+                <p>A basic Express application demonstrating routing, GET and POST requests, middleware and static files.</p>
+                <ul class="tags" aria-label="Technologies"><li>Node.js</li><li>Express</li></ul>
+                <div class="project-footer">
+                  <span class="project-action" aria-hidden="true">Open site <span class="arrow">&#8599;</span></span>
+                  <a class="secondary-link" href="https://github.com/GelBellita/my-express-app" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for Express Web App on GitHub, opens in a new tab</span></a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project tint-butter reveal" style="--i:1">
+              <div class="preview preview-browser" aria-hidden="true">
+                <div class="browser"><div class="browser-bar"><span></span><span></span><span></span></div><img src="images/projects/js-review.jpg" alt="" loading="lazy" width="960" height="600"></div>
+              </div>
+              <div class="project-body">
+                <h3><a class="project-link" href="LINK_JSREVIEW" target="_blank" rel="noopener noreferrer">JavaScript Review<span class="sr-only"> (live site, opens in a new tab)</span></a></h3>
+                <p>A review of JavaScript concepts, from the basics to advanced topics.</p>
+                <ul class="tags" aria-label="Technologies"><li>JavaScript</li></ul>
+                <div class="project-footer">
+                  <span class="project-action" aria-hidden="true">Open site <span class="arrow">&#8599;</span></span>
+                  <a class="secondary-link" href="https://github.com/GelBellita/JS-REVIEW-PROJECT-BELLITA" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for JavaScript Review on GitHub, opens in a new tab</span></a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project tint-rose reveal" style="--i:2">
+              <div class="preview preview-browser" aria-hidden="true">
+                <div class="browser"><div class="browser-bar"><span></span><span></span><span></span></div><img src="images/projects/oop-java.jpg" alt="" loading="lazy" width="960" height="600"></div>
+              </div>
+              <div class="project-body">
+                <h3><a class="project-link" href="LINK_OOP" target="_blank" rel="noopener noreferrer">Object-Oriented Programming<span class="sr-only"> (live site, opens in a new tab)</span></a></h3>
+                <p>Java exercises from an object-oriented programming course, organized by chapter.</p>
+                <ul class="tags" aria-label="Technologies"><li>Java</li></ul>
+                <div class="project-footer">
+                  <span class="project-action" aria-hidden="true">Open site <span class="arrow">&#8599;</span></span>
+                  <a class="secondary-link" href="https://github.com/GelBellita/ooprog21_2024" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for Object-Oriented Programming on GitHub, opens in a new tab</span></a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="about" aria-labelledby="about-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="section-kicker">Profile</p>
-          <h2 id="about-title">About</h2>
-        </div>
-        <div class="about-grid">
-          <div class="about-text reveal">
-            <p>
-              I'm studying for a Bachelor of Science in Information Technology at the University of Cebu &ndash; Main Campus.
-              My strongest areas are SQL databases, HTML and CSS, Python, and Git. I enjoy building complete systems:
-              designing the database, writing the API and shaping the interface people actually use.
-            </p>
-            <p>I'm currently learning React, Tailwind CSS and modern frontend tooling.</p>
+    <!-- About -->
+    <section class="section section-blush scallop-top" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-art reveal" aria-hidden="true">
+          <div class="blob">
+            <img class="cartoon cartoon-grad" src="images/cartoons/grad-survived.png" alt="" width="468" height="520">
           </div>
-          <dl class="skills reveal" style="--i:1">
-            <div><dt>Languages</dt><dd>TypeScript, JavaScript, Python, C#, Dart, Java, PHP</dd></div>
-            <div><dt>Frontend and mobile</dt><dd>HTML, CSS, Angular, Flutter</dd></div>
-            <div><dt>Backend</dt><dd>Node.js, Express, ASP.NET Core, Flask</dd></div>
-            <div><dt>Databases</dt><dd>MySQL, SQL Server, SQLite, Firebase</dd></div>
-            <div><dt>Tools</dt><dd>Git, GitHub, VS Code, Visual Studio, Postman, Render</dd></div>
+          <svg class="deco deco-a float-slow"><use href="#bloom"/></svg>
+          <svg class="deco deco-b sway"><use href="#tulip"/></svg>
+        </div>
+        <div class="about-text reveal" style="--i:1">
+          <p class="pill-label">About me</p>
+          <h2 id="about-title">Almost a graduate,<br>always a builder</h2>
+          <p>
+            I'm studying for a Bachelor of Science in Information Technology at the University of Cebu &ndash; Main Campus.
+            My strongest areas are SQL databases, HTML and CSS, Python, and Git. I love building complete systems:
+            designing the database, writing the API and shaping the interface people actually use.
+          </p>
+          <p>Right now I'm learning React, Tailwind CSS and modern frontend tooling.</p>
+          <dl class="skills">
+            <div><dt>Languages</dt><dd><span>TypeScript</span><span>JavaScript</span><span>Python</span><span>C#</span><span>Dart</span><span>Java</span><span>PHP</span></dd></div>
+            <div><dt>Frontend &amp; mobile</dt><dd><span>HTML</span><span>CSS</span><span>Angular</span><span>Flutter</span></dd></div>
+            <div><dt>Backend</dt><dd><span>Node.js</span><span>Express</span><span>ASP.NET Core</span><span>Flask</span></dd></div>
+            <div><dt>Databases</dt><dd><span>MySQL</span><span>SQL Server</span><span>SQLite</span><span>Firebase</span></dd></div>
+            <div><dt>Tools</dt><dd><span>Git</span><span>GitHub</span><span>VS Code</span><span>Visual Studio</span><span>Postman</span></dd></div>
           </dl>
         </div>
       </div>
     </section>
 
-    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
-      <div class="container contact-inner reveal">
-        <p class="section-kicker">Contact</p>
-        <h2 id="contact-title">Let's work together</h2>
-        <p class="contact-text">I'm looking for IT internship opportunities in Cebu. The best way to reach me or see my latest work is on GitHub.</p>
-        <a class="button button-light" href="https://github.com/GelBellita" target="_blank" rel="noopener noreferrer">
-          github.com/GelBellita<span class="sr-only"> (opens in a new tab)</span>
-        </a>
+    <!-- Contact -->
+    <section class="section section-maroon scallop-top scallop-top-maroon" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-text reveal">
+          <p class="pill-label pill-label-light">Contact</p>
+          <h2 id="contact-title">Let's make something lovely together</h2>
+          <p>I'm looking for IT internship opportunities in Cebu. Send me a message here and it goes straight to my inbox. I usually reply within a day or two.</p>
+          <ul class="contact-links">
+            <li><a href="mailto:gelbellita@gmail.com">gelbellita@gmail.com</a></li>
+            <li><a href="https://github.com/GelBellita" target="_blank" rel="noopener noreferrer">github.com/GelBellita<span class="sr-only"> (opens in a new tab)</span></a></li>
+          </ul>
+          <img class="cartoon cartoon-bow wiggle-on-hover" src="images/cartoons/ghost-bow.png" alt="" aria-hidden="true" width="285" height="420">
+        </div>
+
+        <form class="contact-form reveal" style="--i:1" id="contact-form" action="https://formsubmit.co/gelbellita@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="New message from your portfolio">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://engel-bellita-portfolio.vercel.app/#contact">
+          <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="field">
+            <label for="cf-name">Your name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="100">
+            <p class="field-error" id="cf-name-error" hidden>Please enter your name.</p>
+          </div>
+          <div class="field">
+            <label for="cf-email">Your email</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="150" aria-describedby="cf-email-hint">
+            <p class="field-hint" id="cf-email-hint">So I can reply to you.</p>
+            <p class="field-error" id="cf-email-error" hidden>Please enter a valid email, like name@example.com.</p>
+          </div>
+          <div class="field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" required maxlength="3000"></textarea>
+            <p class="field-error" id="cf-message-error" hidden>Please write a short message.</p>
+          </div>
+          <button class="button button-butter button-block" type="submit">
+            <span class="btn-label">Send message</span>
+          </button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; 2026 Engel Bellita</p>
-      <a href="#top">Back to top</a>
+      <img class="footer-ghost" src="images/cartoons/ghost-hearts.png" alt="" aria-hidden="true" width="420" height="409">
+      <p>Made with love and lots of coffee by Engel Bellita &copy; 2026</p>
+      <a href="#top">Back to top &uarr;</a>
     </div>
   </footer>
 
