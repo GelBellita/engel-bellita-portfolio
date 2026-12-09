@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engel B. Bellita – Résumé</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <style>
+    @page { size: A4; margin: 0; }
+    :root { --forest:#0a3323; --maroon:#7a2335; --ink:#1d2320; --soft:#4d5551; --line:#dcd7cb; --tint:#f2efe7; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: #e9e6df; }
+    body { font: 400 9.6pt/1.45 Inter, "Segoe UI", Arial, sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { width: 210mm; min-height: 297mm; margin: 12mm auto; background: #fff; display: grid; grid-template-columns: 64mm 1fr; box-shadow: 0 8px 30px rgba(0,0,0,.12); }
+    @media print { html, body { background: #fff; } .page { margin: 0; box-shadow: none; } }
+
+    aside { background: var(--forest); color: #e4ece6; padding: 14mm 8mm 12mm 9mm; }
+    .photo { width: 36mm; height: 45mm; object-fit: cover; border-radius: 3mm; display: block; margin-bottom: 7mm; background: #fff; }
+    aside h2 { font: 600 8pt/1 Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #b7cfa0; margin: 7mm 0 3mm; padding-bottom: 2mm; border-bottom: 1px solid rgba(255,255,255,.18); }
+    aside ul { list-style: none; margin: 0; padding: 0; }
+    .contact li { margin-bottom: 2.6mm; word-break: break-word; }
+    .contact span { display: block; font-size: 7.4pt; text-transform: uppercase; letter-spacing: .08em; color: #9fb5a7; }
+    aside a { color: #fff; text-decoration: none; }
+    .skill-group { margin-bottom: 3.2mm; }
+    .skill-group strong { display: block; font-weight: 600; color: #fff; margin-bottom: .8mm; }
+    .skill-group p { margin: 0; color: #d3ddd6; }
+
+    main { padding: 14mm 13mm 12mm 11mm; }
+    h1 { font: 700 26pt/1 "Source Serif 4", Georgia, serif; color: var(--forest); margin: 0; letter-spacing: -.01em; }
+    .role { font-weight: 600; font-size: 11pt; color: var(--maroon); margin: 2.5mm 0 5mm; }
+    .summary { color: var(--soft); margin: 0 0 2mm; }
+    main h2 { font: 700 9pt/1 Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--forest); margin: 7mm 0 3.5mm; padding-bottom: 2mm; border-bottom: 1.5px solid var(--forest); }
+    .item { margin-bottom: 4.2mm; break-inside: avoid; }
+    .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+    .item h3 { font-size: 10.4pt; font-weight: 700; margin: 0; color: var(--ink); }
+    .item .meta { font-size: 8.4pt; color: var(--soft); white-space: nowrap; }
+    .item .sub { font-size: 8.6pt; color: var(--maroon); font-weight: 600; margin: .6mm 0 1.2mm; }
+    .item ul { margin: 0; padding-left: 4mm; color: var(--soft); }
+    .item li { margin-bottom: .6mm; }
+    .item li::marker { color: var(--forest); }
+    .link { font-size: 8.2pt; color: var(--forest); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <aside>
+      <img class="photo" src="../images/profile/engel-bellita.jpg" alt="Engel Bellita">
+
+      <h2>Contact</h2>
+      <ul class="contact">
+        <li><span>Email</span><a href="mailto:gelbellita@gmail.com">gelbellita@gmail.com</a></li>
+        <li><span>Portfolio</span><a href="https://engel-bellita-portfolio.vercel.app/">engel-bellita-portfolio.vercel.app</a></li>
+        <li><span>GitHub</span><a href="https://github.com/GelBellita">github.com/GelBellita</a></li>
+        <li><span>Location</span>Cebu, Philippines</li>
+      </ul>
+
+      <h2>Technical skills</h2>
+      <div class="skill-group"><strong>Languages</strong><p>TypeScript, JavaScript, Python, C#, Dart, Java, PHP, SQL</p></div>
+      <div class="skill-group"><strong>Frontend &amp; mobile</strong><p>HTML, CSS, Angular, Flutter</p></div>
+      <div class="skill-group"><strong>Backend</strong><p>Node.js, Express, ASP.NET Core MVC, Flask, REST APIs, JWT authentication</p></div>
+      <div class="skill-group"><strong>Databases</strong><p>MySQL, SQL Server, SQLite, Firebase, Sequelize, Entity Framework Core</p></div>
+      <div class="skill-group"><strong>Tools</strong><p>Git, GitHub, VS Code, Visual Studio, Postman, Vercel, Render</p></div>
+
+      <h2>Currently learning</h2>
+      <p style="margin:0;color:#d3ddd6">React, Tailwind CSS and modern frontend tooling</p>
+    </aside>
+
+    <main>
+      <h1>Engel B. Bellita</h1>
+      <p class="role">Full-Stack Developer &middot; BSIT Student</p>
+      <p class="summary">
+        4th-year Information Technology student who builds complete web and mobile applications, from database design
+        and REST APIs to the interfaces people use. Has deployed several projects online. Seeking an IT internship in Cebu.
+      </p>
+
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-head"><h3>Bachelor of Science in Information Technology</h3><span class="meta">In progress</span></div>
+        <p class="sub">University of Cebu &ndash; Main Campus &middot; 4th year</p>
+      </div>
+
+      <h2>Projects</h2>
+      <div class="item">
+        <div class="item-head"><h3>Alisto &ndash; Emergency Alert App</h3><span class="meta">Flutter &middot; Firebase &middot; Kotlin</span></div>
+        <ul>
+          <li>Mobile app that alerts families when an elderly relative needs help, paired with a Raspberry Pi device.</li>
+          <li>Real-time alerts with a loud alarm, device location and alert history.</li>
+        </ul>
+        <a class="link" href="https://alisto-five.vercel.app/">alisto-five.vercel.app</a>
+      </div>
+      <div class="item">
+        <div class="item-head"><h3>Plantopia &ndash; Online Plant Shop</h3><span class="meta">ASP.NET Core MVC &middot; C# &middot; EF Core</span></div>
+        <ul>
+          <li>E-commerce site with a categorized catalog, search, wishlist, cart, checkout and order tracking.</li>
+          <li>User accounts with hashed passwords, sessions and notifications; deployed with Docker on Render.</li>
+        </ul>
+        <a class="link" href="https://plantopia-0cmr.onrender.com/">plantopia-0cmr.onrender.com</a>
+      </div>
+      <div class="item">
+        <div class="item-head"><h3>Sit-In Monitoring System</h3><span class="meta">Python &middot; Flask &middot; SQLite</span></div>
+        <ul>
+          <li>Manages student use of the College of Computer Studies labs: reservations, session history and feedback.</li>
+          <li>Includes notifications, a leaderboard and an admin side.</li>
+        </ul>
+        <a class="link" href="https://sit-in-monitoring-system-nine.vercel.app/">sit-in-monitoring-system-nine.vercel.app</a>
+      </div>
+      <div class="item">
+        <div class="item-head"><h3>IPT 2026 &ndash; Full-Stack Account System</h3><span class="meta">Angular &middot; Node.js &middot; TypeScript</span></div>
+        <ul>
+          <li>Angular frontend with a TypeScript/Express API: JWT authentication, email verification and admin pages.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><h3>REST APIs</h3><span class="meta">TypeScript &middot; Express &middot; Sequelize</span></div>
+        <ul>
+          <li>Node MySQL API: registration, email verification, refresh tokens, password reset and role-based access.</li>
+          <li>TypeScript CRUD API: user management with request validation and password hashing.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><h3>AGRITECH &amp; LEFTO &ndash; Group Projects</h3><span class="meta">Java &middot; Swing</span></div>
+        <ul>
+          <li>Desktop apps from an object-oriented programming course: a produce marketplace with cart and checkout, and a surplus-food ordering app.</li>
+        </ul>
+        <a class="link" href="https://oop-java-bellita.vercel.app/">oop-java-bellita.vercel.app</a>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

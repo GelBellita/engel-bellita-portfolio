@@ -9,7 +9,11 @@
   window.addEventListener('scroll', onScroll, { passive: true });
 
   // Reveal sections and cards as they enter the viewport
-  var revealEls = document.querySelectorAll('.reveal');
+  var revealEls = document.querySelectorAll('.section-head, .card, .more, .about-text, .skills-panel, .contact-text, .contact-form, .facts');
+  revealEls.forEach(function (el) {
+    el.classList.add('reveal');
+    if (el.classList.contains('card')) el.style.setProperty('--i', Array.prototype.indexOf.call(el.parentNode.children, el) % 2);
+  });
   if (reduceMotion || !('IntersectionObserver' in window)) {
     revealEls.forEach(function (el) { el.classList.add('is-visible'); });
   } else {
@@ -40,19 +44,6 @@
     }, { rootMargin: '-45% 0px -50% 0px' });
     sections.forEach(function (s) { if (s) navObserver.observe(s); });
   }
-
-  // Little "boop" when a cartoon is clicked
-  document.querySelectorAll('.cartoon, .peek, .footer-ghost').forEach(function (el) {
-    el.addEventListener('click', function () {
-      if (reduceMotion) return;
-      el.classList.remove('is-booped');
-      void el.offsetWidth; // restart the animation
-      el.classList.add('is-booped');
-    });
-    el.addEventListener('animationend', function (e) {
-      if (e.animationName === 'wiggle') el.classList.remove('is-booped');
-    });
-  });
 
   // ---------- Contact form ----------
   var form = document.getElementById('contact-form');
